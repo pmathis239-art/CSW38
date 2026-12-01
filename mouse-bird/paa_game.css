@@ -1,25 +1,22 @@
-/*
-   Pixal Arts and Entertainment
-   Mouse Bird game layout
-*/
-
 #gameBox {
    display: flex;
    justify-content: center;
    align-items: center;
+   width: 100%;
    min-height: 500px;
    padding: 15px;
    box-sizing: border-box;
    overflow: hidden;
+   background: url("back.png") center / cover no-repeat;
+   border-radius: 20px;
 }
 
 #myCanvas {
    display: block;
-   width: min(320px, 100%);
-   height: auto;
-   aspect-ratio: 2 / 3;
-   margin: 0 auto;
+   width: 320px;
+   height: 480px;
+   max-width: 100%;
    border: 1px solid #0a3cda;
-   background: url("game_assets/back.png") center / 100% 100% no-repeat;
+   background: transparent;
    touch-action: manipulation;
 }
