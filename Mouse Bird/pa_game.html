@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <!--
+      New Perspectives on HTML and CSS, 8th Edition
+      Tutorial 8 - Case Problem 2
+      Pixal Arts and Entertainment
+      Author: Phillip Mathis
+      Updated: Mouse Bird JavaScript Game Integration
+      Filename: pa_game.html
+   -->
+
+   <meta charset="utf-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1" />
+   <title>Pixal Arts and Entertainment: Mouse Bird</title>
+
+   <link href="paa_reset.css" rel="stylesheet" />
+   <link href="paa_styles.css" rel="stylesheet" />
+   <link href="paa_animate.css" rel="stylesheet" />
+   <link href="paa_game.css" rel="stylesheet" />
+</head>
+
+<body>
+   <header>
+      <nav class="horizontal" id="topLinks">
+         <img src="paa_logo.png" alt="Pixal Arts and Entertainment" id="companyLogo" />
+         <ul>
+            <li><a href="#">members</a></li>
+            <li><a href="#">shopping cart</a></li>
+            <li><a href="#">support</a></li>
+            <li><a href="#">contact us</a></li>
+         </ul>
+      </nav>
+
+      <img src="paa_game.png" alt="Mouse Bird" id="gameLogo" />
+
+      <nav class="horizontal" id="gameLinks">
+         <ul>
+            <li><a href="#">play</a></li>
+            <li><a href="#">screenshots</a></li>
+            <li><a href="#">high scores</a></li>
+            <li><a href="#">hints</a></li>
+         </ul>
+      </nav>
+   </header>
+
+   <section>
+      <aside>
+         <p>&#9733;&#9733;&#9733;&#9733;&#9733;<br />
+            &mdash; Digital Game Review</p>
+         <p>&ldquo;Best New Arcade Game&rdquo;<br />
+            &mdash; <em>Gamers' Choice Awards</em></p>
+         <p>&ldquo;Fun and Addicting&rdquo;<br />
+            &mdash; <em>Arcade World</em></p>
+         <p>&ldquo;Crazy and Endlessly Inventive&rdquo;<br />
+            &mdash; M' Board</p>
+      </aside>
+
+      <div id="gameBox">
+         <canvas id="myCanvas" width="320" height="480"
+            aria-label="Mouse Bird game. Click, tap, or press a key to start and make the bird fly.">
+            Your browser does not support the HTML5 canvas element.
+         </canvas>
+      </div>
+
+      <article>
+         <p>Take control of Mouse Bird! Help the bird fly through the openings
+            between the pipes. Click, tap, or press a key to make the bird flap
+            and avoid the obstacles.</p>
+         <p>The game gets challenging as you guide the bird through a series
+            of moving obstacles. See how far you can travel before hitting a
+            pipe or leaving the playing area.</p>
+         <p>Click, tap, or press a key to begin. After a game ends, use the
+            same controls to play again.</p>
+      </article>
+   </section>
+
+   <footer>
+      Pixal Arts and Entertainment &copy; 2021 English (US)
+      <span>
+         <a href="#">About</a>
+         <a href="#">Developers</a>
+         <a href="#">Terms</a>
+      </span>
+   </footer>
+
+   <script src="game_assets/mouse_bird.js"></script>
+</body>
+</html>
