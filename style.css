@@ -445,10 +445,10 @@ footer p {
 /* Mobile Layout */
 
 @media (max-width: 650px) {
-   .header-content {
-      flex-direction: column;
-      gap: 15px;
-   }
+  .site-header {
+    flex-direction: column;
+    gap: 12px;
+}
 
    .main-nav {
       gap: 18px;
