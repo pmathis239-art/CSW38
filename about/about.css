@@ -1,4 +1,9 @@
-/* Main Styles */
+
+/* =========================================
+   CSW 38 - ABOUT PAGE
+   Main Styles
+========================================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -14,6 +19,10 @@
     --border: rgba(0, 229, 255, 0.2);
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: Arial, sans-serif;
     background: var(--background);
@@ -21,7 +30,10 @@ body {
     line-height: 1.7;
 }
 
-/* Header */
+/* =========================================
+   Header and Navigation
+========================================= */
+
 .site-header {
     display: flex;
     justify-content: space-between;
@@ -63,15 +75,17 @@ nav a.active {
     color: var(--cyan);
 }
 
-/* Main Sections */
+/* =========================================
+   Main Layout
+========================================= */
+
 main {
     width: min(1100px, 90%);
     margin: auto;
 }
 
-.about-hero {
-    text-align: center;
-    padding: 90px 20px 70px;
+section:not(.about-hero) {
+    margin-bottom: 75px;
 }
 
 .eyebrow {
@@ -79,6 +93,15 @@ main {
     font-size: 0.8rem;
     letter-spacing: 3px;
     margin-bottom: 12px;
+}
+
+/* =========================================
+   About Hero
+========================================= */
+
+.about-hero {
+    text-align: center;
+    padding: 90px 20px 70px;
 }
 
 h1 {
@@ -92,9 +115,9 @@ h1 {
     margin: 20px auto 0;
 }
 
-section:not(.about-hero) {
-    margin-bottom: 75px;
-}
+/* =========================================
+   Section Headings
+========================================= */
 
 .section-heading {
     margin-bottom: 25px;
@@ -106,7 +129,10 @@ section:not(.about-hero) {
     line-height: 1.3;
 }
 
-/* Creator Card */
+/* =========================================
+   Cards
+========================================= */
+
 .info-card,
 .course-card,
 .skill-card {
@@ -115,6 +141,10 @@ section:not(.about-hero) {
     border-radius: 16px;
     padding: 30px;
 }
+
+/* =========================================
+   Creator Section
+========================================= */
 
 .info-card {
     display: flex;
@@ -148,7 +178,10 @@ section:not(.about-hero) {
     color: var(--muted);
 }
 
-/* Course Information */
+/* =========================================
+   Course Information
+========================================= */
+
 .course-card {
     border-left: 3px solid var(--cyan);
 }
@@ -167,18 +200,14 @@ section:not(.about-hero) {
     margin-bottom: 15px;
 }
 
-.official-description {
-    margin-top: 30px;
-    padding: 25px;
-    background: rgba(0, 229, 255, 0.05);
-    border-radius: 12px;
+.course-card > p:last-child {
+    margin-bottom: 0;
 }
 
-.official-description h3 {
-    color: var(--cyan);
-}
+/* =========================================
+   Skills Section
+========================================= */
 
-/* Skills */
 .skills-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -201,7 +230,10 @@ section:not(.about-hero) {
     margin-bottom: 15px;
 }
 
-/* Mission Animation */
+/* =========================================
+   Mission Orbit Animation
+========================================= */
+
 .mission-section {
     display: flex;
     align-items: center;
@@ -257,7 +289,10 @@ section:not(.about-hero) {
     }
 }
 
-/* Reveal Animation */
+/* =========================================
+   Scroll Reveal Animation
+========================================= */
+
 .reveal {
     opacity: 0;
     transform: translateY(25px);
@@ -269,7 +304,10 @@ section:not(.about-hero) {
     transform: translateY(0);
 }
 
-/* Footer */
+/* =========================================
+   Footer
+========================================= */
+
 footer {
     text-align: center;
     padding: 30px 15px;
@@ -278,14 +316,20 @@ footer {
     font-size: 0.9rem;
 }
 
-/* Tablet */
+/* =========================================
+   Tablet Layout
+========================================= */
+
 @media (max-width: 850px) {
     .skills-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
-/* Mobile */
+/* =========================================
+   Mobile Layout
+========================================= */
+
 @media (max-width: 600px) {
     .site-header {
         flex-direction: column;
@@ -309,15 +353,20 @@ footer {
     .about-hero {
         padding: 65px 10px;
     }
+
+    .mission-section {
+        padding: 25px 20px;
+    }
 }
 
-/* Reduced Motion */
+/* Reduced Motion Accessibility */
+
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
     *::after {
-        animation-duration: 0.01ms !important;
-        transition-duration: 0.01ms !important;
+        animation: none !important;
+        transition: none !important;
         scroll-behavior: auto !important;
     }
 
