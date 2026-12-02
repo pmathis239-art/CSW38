@@ -1,134 +1,214 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
    <meta charset="utf-8">
    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <title>CSW 38 | Web Design Classwork</title>
-   <link href="style.css" rel="stylesheet">
+
+   <title>CSW 38 | Digital Portfolio</title>
+
+   <link rel="stylesheet" href="style.css">
+   <script src="js/home.js" defer></script>
 </head>
 
 <body>
 
-   <header>
+   <canvas id="starfield" aria-hidden="true"></canvas>
+
+   <header class="site-header">
       <div class="header-content">
-         <p class="course">CSW 38</p>
-         <h1>Web Design Classwork</h1>
-         <p class="subtitle">HTML5, CSS, and Web Animation</p>
+         <a href="index.html" class="logo">
+            <span>CSW</span> 38
+         </a>
+
+         <nav aria-label="Main navigation">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="media.html">Media</a>
+         </nav>
       </div>
    </header>
 
    <main>
 
+      <section class="hero">
+         <div class="hero-content">
+            <p class="eyebrow">WELCOME TO MY DIGITAL SPACE</p>
+
+            <h1>
+               CSW 38
+               <span>Web Design Portfolio</span>
+            </h1>
+
+            <p class="hero-description">
+               Exploring the future of web development through
+               HTML5, CSS3, JavaScript, animation, and interactive
+               digital experiences.
+            </p>
+
+            <a href="#assignments" class="hero-button">
+               EXPLORE MY PROJECTS
+               <span>&#8594;</span>
+            </a>
+         </div>
+
+         <div class="hero-decoration" aria-hidden="true">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="core">
+               <span>CSW</span>
+               <strong>38</strong>
+            </div>
+         </div>
+      </section>
+
       <section class="welcome">
-         <h2>My Classwork</h2>
+         <p class="section-label">DIGITAL CREATIONS</p>
+         <h2>Welcome to My Classwork</h2>
+
          <p>
-            Welcome to my CSW 38 classwork website. This page contains
-            assignments and projects completed throughout the course.
+            This portfolio showcases my progress throughout CSW 38.
+            From foundational HTML and CSS exercises to interactive
+            JavaScript games and animated web experiences, each
+            project represents another step in my web development
+            journey.
          </p>
       </section>
 
-      <section>
-         <h2>Assignments</h2>
+      <section class="projects" id="assignments">
+
+         <div class="section-heading">
+            <div>
+               <p class="section-label">MY COLLECTION</p>
+               <h2>Featured Projects</h2>
+            </div>
+
+            <span class="project-count">08 PROJECTS</span>
+         </div>
 
          <div class="assignments">
 
             <article class="card">
+               <span class="card-number">01</span>
+               <div class="card-icon">◷</div>
                <h3>Canvas Clockface</h3>
                <p>
-                  A Canvas-based clock animation created as part of the
-                  web animation exercises.
+                  A Canvas-based clock animation created as part
+                  of the web animation exercises.
                </p>
                <a href="canvas-clock/Clockface.html">
-                  View Assignment
+                  View Project <span>&#8594;</span>
                </a>
             </article>
 
             <article class="card">
+               <span class="card-number">02</span>
+               <div class="card-icon">&lt;/&gt;</div>
                <h3>Publishing Exercise 2-2</h3>
                <p>
-                  Chapter 2 exercise demonstrating HTML and CSS files
-                  published through GitHub Pages.
+                  A Chapter 2 exercise demonstrating HTML and CSS
+                  files published through GitHub Pages.
                </p>
                <a href="publishing-exercise-2-2/code2-2.html">
-                  View Assignment
+                  View Project <span>&#8594;</span>
                </a>
             </article>
 
             <article class="card">
+               <span class="card-number">03</span>
+               <div class="card-icon">★</div>
                <h3>A Soldier's Scrapbook</h3>
                <p>
-                  A web project created as part of the CSW 38 web design
-                  coursework.
+                  A web project created as part of the CSW 38
+                  web design coursework.
                </p>
                <a href="a soldiers scrapbook/ss_dday.html">
-                  View Assignment
+                  View Project <span>&#8594;</span>
                </a>
             </article>
 
             <article class="card">
+               <span class="card-number">04</span>
+               <div class="card-icon">◇</div>
                <h3>Chupacabra Music Festival</h3>
                <p>
-                  A 3D CSS cube project featuring animated text for the
-                  Chupacabra Music Festival.
+                  A 3D CSS cube project featuring animated text
+                  for the Chupacabra Music Festival.
                </p>
                <a href="chupacabra/cf_home.html">
-                  View Assignment
+                  View Project <span>&#8594;</span>
                </a>
             </article>
 
             <article class="card">
-               <h3>Cauli-Wood Gallery Animation</h3>
+               <span class="card-number">05</span>
+               <div class="card-icon">▧</div>
+               <h3>Cauli-Wood Gallery</h3>
                <p>
-                  A gallery website featuring spinning images and
-                  interactive hover animations using CSS and JavaScript.
+                  A gallery website featuring spinning images
+                  and interactive CSS and JavaScript animations.
                </p>
                <a href="Cauli-Wood-Gallery/cw_home.html">
-                  View Assignment
+                  View Project <span>&#8594;</span>
                </a>
             </article>
 
-            <article class="card">
+            <article class="card featured-card">
+               <span class="card-number">06</span>
+               <div class="card-icon">✦</div>
                <h3>Space Defender Game</h3>
                <p>
                   A sci-fi arcade game featuring animated graphics,
-                  interactive gameplay, JavaScript functionality,
-                  and responsive CSS styling.
+                  interactive gameplay, and JavaScript functionality.
                </p>
                <a href="SpaceDefender_Project/SpaceDefender_Improved.htm">
-                  Play Space Defender
+                  Play Game <span>&#8594;</span>
                </a>
             </article>
 
-            <!-- Interactive Action Button Assignment -->
             <article class="card">
+               <span class="card-number">07</span>
+               <div class="card-icon">◎</div>
                <h3>Interactive Action Button</h3>
                <p>
-                  A CSS animation project demonstrating interactive
-                  button effects, hover transformations, active states,
-                  and smooth transitions.
+                  A CSS animation project demonstrating hover
+                  transformations, active states, and transitions.
                </p>
                <a href="interactive-button/index.html">
-                  View Assignment
+                  View Project <span>&#8594;</span>
                </a>
             </article>
-            <!-- Mouse Bird Game -->
-         <article class="card">
-            <h3>Mouse Bird Game</h3>
-            <p>
-               An interactive arcade game featuring a flying bird,
-               animated obstacles, collision detection, and
-               JavaScript-powered gameplay.
-            </p>
-            <a href="mouse-bird/pa_game.html">
-               Play Mouse Bird
-            </a>
-         </article>
+
+            <article class="card">
+               <span class="card-number">08</span>
+               <div class="card-icon">✈</div>
+               <h3>Mouse Bird Game</h3>
+               <p>
+                  An interactive arcade game featuring a flying
+                  bird, animated obstacles, and collision detection.
+               </p>
+               <a href="mouse-bird/pa_game.html">
+                  Play Game <span>&#8594;</span>
+               </a>
+            </article>
 
          </div>
       </section>
 
+      <section class="closing">
+         <p class="section-label">CONTINUING TO BUILD</p>
+         <h2>Learning. Creating. Innovating.</h2>
+         <p>
+            Every project is an opportunity to turn ideas into
+            interactive digital experiences.
+         </p>
+      </section>
+
    </main>
+
+   <footer>
+      <p>CSW 38 | Web Design Portfolio</p>
+      <p>&copy; 2026 Phillip Mathis. All Rights Reserved.</p>
+   </footer>
 
 </body>
 </html>
