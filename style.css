@@ -500,19 +500,6 @@ footer p {
       transition-duration: 0.01ms !important;
    }
 }
-.main-nav {
-    display: flex;
-    justify-content: center;
-    gap: 30px;
-    padding: 15px;
-}
-
-.main-nav a {
-    color: #2dd4bf;
-    text-decoration: none;
-    font-weight: bold;
-}
-
 /* Navigation bar */
 .main-nav {
     display: flex;
