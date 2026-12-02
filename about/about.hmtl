@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | CSW 38 Portfolio</title>
+    <link rel="stylesheet" href="about.css">
+    <script src="about.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a href="index.html" class="logo">CSW <span>38</span></a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active">About</a>
+            <a href="media.html">Media</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="about-hero">
+            <p class="eyebrow">SYSTEM INFORMATION // 001</p>
+            <h1>About <span>CSW 38</span></h1>
+            <p class="hero-text">
+                Exploring the connection between creativity, code, and
+                interactive web experiences.
+            </p>
+        </section>
+
+        <section class="creator-section reveal">
+            <div class="section-heading">
+                <p class="eyebrow">THE CREATOR</p>
+                <h2>Meet the <span>Developer</span></h2>
+            </div>
+
+            <div class="info-card">
+                <div class="creator-icon">PM</div>
+                <div>
+                    <h3>Phillip Mathis</h3>
+                    <p>
+                        I am a student learning how to build and improve
+                        websites using HTML, CSS, and JavaScript. This
+                        portfolio brings together my CSW 38 assignments
+                        and demonstrates the skills I have developed
+                        throughout the course.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="course-section reveal">
+            <div class="section-heading">
+                <p class="eyebrow">COURSE OVERVIEW</p>
+                <h2>Your Mission, Should You Choose to <span>Accept It</span></h2>
+            </div>
+
+ 
+            <div class="course-card">
+                <div class="course-icon">INFO</div>
+            
+                <h3>Why I Enjoy CSW 38</h3>
+            
+                <p>
+                    CSW 38 is a web animation class that explores how creativity
+                    and coding come together to bring websites to life. I enjoy
+                    web animations because they make websites more interactive,
+                    visually interesting, and engaging.
+                </p>
+            
+                <p>
+                    Throughout this course, I have been learning how to use
+                    HTML, CSS, and JavaScript to create animations, graphics,
+                    and interactive features. I enjoy seeing how a few lines
+                    of code can turn a basic webpage into something more
+                    dynamic and creative.
+                </p>
+            
+                <p>
+                    My goal is to continue improving my skills and explore
+                    different ways to use animation to make websites stand
+                    out.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="skills-section reveal">
+            <div class="section-heading">
+                <p class="eyebrow">SKILLS IN DEVELOPMENT</p>
+                <h2>What I Am <span>Learning</span></h2>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <span class="skill-number">01</span>
+                    <h3>HTML5</h3>
+                    <p>Building the structure and content of web pages.</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-number">02</span>
+                    <h3>CSS3</h3>
+                    <p>Designing layouts, colors, effects, and animations.</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-number">03</span>
+                    <h3>JavaScript</h3>
+                    <p>Adding functionality and interactive features.</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-number">04</span>
+                    <h3>HTML Canvas</h3>
+                    <p>Creating graphics and animations with code.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="mission-section reveal">
+            <div class="mission-orbit">
+                <div class="orbit-ring"></div>
+                <div class="orbit-core">38</div>
+            </div>
+
+            <div>
+                <p class="eyebrow">MISSION STATUS</p>
+                <h2>Learning. Creating. <span>Improving.</span></h2>
+                <p>
+                    This portfolio represents my progress throughout
+                    CSW 38 and my continued development as a web designer.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created December 1, 2026</p>
+        <p>&copy; 2026 Phillip Mathis. All Rights Reserved.</p>
+        <p>CSW 38 | Web Design Portfolio</p>
+    </footer>
+
+</body>
+</html>
