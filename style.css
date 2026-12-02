@@ -1,3 +1,4 @@
+
 @charset "utf-8";
 
 /* CSW 38 Portfolio */
@@ -82,40 +83,35 @@ footer {
    color: var(--cyan);
 }
 
-/* Navigation bar */
+/* Navigation */
+
 .main-nav {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 25px;
-    padding: 12px;
-    background-color: #111827;
-    border-bottom: 2px solid #2dd4bf;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 25px;
+   padding: 0;
 }
 
-/* Navigation links */
 .main-nav a {
-    color: #e5e7eb;
-    text-decoration: none;
-    font-weight: bold;
-    font-size: 14px;
-    padding: 7px 12px;
-    border-radius: 5px;
-    transition: 0.3s ease;
+   color: var(--muted);
+   text-decoration: none;
+   font-weight: bold;
+   font-size: 14px;
+   padding: 7px 12px;
+   border-radius: 5px;
+   transition: 0.3s ease;
 }
 
-/* Hover effect */
 .main-nav a:hover {
-    color: #2dd4bf;
-    background-color: #1f2937;
+   color: var(--cyan);
+   background: var(--surface-light);
 }
 
-/* Active page */
 .main-nav a.active {
-    color: #111827;
-    background-color: #2dd4bf;
+   color: var(--background);
+   background: var(--cyan);
 }
-
 
 /* Hero Section */
 
@@ -460,8 +456,9 @@ footer p {
       gap: 15px;
    }
 
-   nav {
-      gap: 22px;
+   .main-nav {
+      gap: 18px;
+      flex-wrap: wrap;
    }
 
    .hero {
