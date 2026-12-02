@@ -412,7 +412,36 @@ footer {
     font-weight: bold;
 }
 
+/* Navigation bar */
+.main-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    padding: 18px;
+    background-color: #111827;
+    border-bottom: 2px solid #2dd4bf;
+}
+
+/* Navigation links */
+.main-nav a {
+    color: #e5e7eb;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+/* Hover effect */
 .main-nav a:hover {
-    color: white;
-    text-decoration: underline;
+    color: #2dd4bf;
+    background-color: #1f2937;
+}
+
+/* Current page */
+.main-nav a.active {
+    color: #111827;
+    background-color: #2dd4bf;
 }
