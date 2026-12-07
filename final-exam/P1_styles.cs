@@ -8,6 +8,7 @@
   background-repeat: no-repeat;
   background-size: 100% 100%;
   background-attachment: fixed;
+  background-image: url("Bckgrnd.jpg");
 }
 
 .s2-page a {
